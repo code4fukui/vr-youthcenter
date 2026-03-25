@@ -1,23 +1,25 @@
 # vr-youthcenter
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A VR experience showcasing the AR Fukui Youth Center.
+AR福井ユースセンター
 
-## Demo
-View the demo at https://js.sabae.cc/vr-youthcenter/
+**Live demo**: https://code4fukui.github.io/vr-youthcenter/
 
-## Features
-- Immersive virtual reality experience
-- Showcases the facilities of the AR Fukui Youth Center
-- Uses the `egvr.js` library for VR rendering
+## Technology Stack
 
-## Requirements
-No additional requirements, the experience runs in a modern web browser.
+**Browser modules (ES imports):**
 
-## Usage
-1. Open the demo link in a compatible web browser.
-2. Allow the browser to access your device's VR capabilities.
-3. Explore the virtual youth center.
+- [`egvr.js`](https://js.sabae.cc/egvr.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-youthcenter/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
